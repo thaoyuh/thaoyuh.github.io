@@ -18,8 +18,8 @@
     - "Thao Le"
     - "Bernd Heidergott"
   year: 2026
-  type: working-paper
-  venue: "Forthcoming at the Winter Simulation Conference 2026 (manuscript on request)"
+  type: publication
+  venue: "Proceedings of the 2026 Winter Simulation Conference"
 
 - title: "Growth in Saturated Markets: A Markov-based Network Optimization Approach"
   authors:
@@ -38,14 +38,16 @@
   type: work-in-progress
   venue: "Work in Progress"
 
-- title: "Signal Flow Via First Hit Paths"
+- title: "Multiplicative Path Weights in Networks: From Katz Connectivity to Mean First-Passage Times"
   authors:
     - "Robbert van der Burg"
     - "Bernd Heidergott"
     - "Thao Le"
+    - "Alessandro Zocca"
   year: 2026
-  type: work-in-progress
-  venue: "Work in Progress"
+  type: preprint
+  venue: "arXiv"
+  arxiv: "2610.21474"
 
 - title: "Interpretable Role-Based Clustering in Multi-Layer Financial Networks"
   authors:
