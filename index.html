@@ -72,13 +72,10 @@ description: Thao Le - PhD Candidate in Applied Mathematics at Vrije Universitei
   <div class="news-list">
     {% assign sorted_news = site.news | sort: 'date' | reverse %}
     {% for item in sorted_news limit: 6 %}
-    <article class="news-item">
-      <div class="news-date">{{ item.date | date: "%b %Y" }}</div>
-      <div class="news-content">
-        <span class="news-tag {{ item.type }}">{{ item.type }}</span>
-        {{ item.content | markdownify | remove: '<p>' | remove: '</p>' }}
-      </div>
-    </article>
+    {% include news-item.html item=item %}
     {% endfor %}
+  </div>
+  <div class="news-more">
+    <a href="{{ '/news/' | relative_url }}" class="news-more-button">See more <span aria-hidden="true">&rarr;</span></a>
   </div>
 </section>

@@ -5,9 +5,12 @@ description: Curriculum Vitae - Thao Le
 permalink: /cv/
 ---
 
+{% assign cv_version = site.time | date: '%s' %}
+{% assign cv_url = '/assets/files/CV_Thao_Le.pdf' | relative_url | append: '?v=' | append: cv_version %}
+
 <div class="cv-header">
   <h1>Curriculum Vitae</h1>
-  <a href="{{ '/assets/files/CV_Thao_Le.pdf' | relative_url }}" class="cv-download" download>
+  <a href="{{ cv_url }}" class="cv-download" download="CV_Thao_Le.pdf" data-goatcounter-click="cv-download" data-goatcounter-title="CV download">
     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     Download PDF
   </a>
@@ -15,10 +18,10 @@ permalink: /cv/
 
 <div class="cv-embed">
   <iframe 
-    src="{{ '/assets/files/CV_Thao_Le.pdf' | relative_url }}" 
+    src="{{ cv_url }}"
     width="100%" 
     height="800px" 
     style="border: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(26, 39, 68, 0.1);">
-    <p>Your browser does not support PDF embedding. <a href="{{ '/assets/files/CV_Thao_Le.pdf' | relative_url }}">Download the PDF</a> instead.</p>
+    <p>Your browser does not support PDF embedding. <a href="{{ cv_url }}">Download the PDF</a> instead.</p>
   </iframe>
 </div>

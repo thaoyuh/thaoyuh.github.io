@@ -31,8 +31,7 @@
   
   {% include footer.html %}
   {% if site.goatcounter_code and site.goatcounter_code != empty %}
-  {% include analytics-consent.html %}
-  <script src="{{ '/assets/js/analytics-consent.js' | relative_url }}" defer></script>
+  <script data-goatcounter="https://{{ site.goatcounter_code | escape }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   {% endif %}
   
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>

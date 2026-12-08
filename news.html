@@ -1,0 +1,18 @@
+---
+layout: default
+title: News
+description: Research news and academic updates from Thao Le
+permalink: /news/
+---
+
+<div class="news-page-header">
+  <h1>News</h1>
+  <p>Research updates, conference presentations, and academic milestones.</p>
+</div>
+
+<div class="news-list">
+  {% assign sorted_news = site.news | sort: 'date' | reverse %}
+  {% for item in sorted_news %}
+  {% include news-item.html item=item %}
+  {% endfor %}
+</div>

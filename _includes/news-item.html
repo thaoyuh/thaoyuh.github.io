@@ -1,0 +1,7 @@
+<article class="news-item">
+  <time class="news-date" datetime="{{ include.item.date | date: '%Y-%m-%d' }}">{{ include.item.date | date: "%b %Y" }}</time>
+  <div class="news-content">
+    <span class="news-tag {{ include.item.type }}">{{ include.item.type }}</span>
+    {{ include.item.content | markdownify | remove: '<p>' | remove: '</p>' }}
+  </div>
+</article>
