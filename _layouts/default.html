@@ -30,6 +30,10 @@
   </main>
   
   {% include footer.html %}
+  {% if site.goatcounter_code and site.goatcounter_code != empty %}
+  {% include analytics-consent.html %}
+  <script src="{{ '/assets/js/analytics-consent.js' | relative_url }}" defer></script>
+  {% endif %}
   
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>

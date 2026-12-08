@@ -12,6 +12,9 @@ github_username: thaoyuh
 orcid: "0009-0008-1891-2346"
 google_scholar: "GNGG6AYAAAAJ"
 
+# Optional visitor analytics. Enter your GoatCounter site code to enable.
+goatcounter_code: ""
+
 # Build settings
 markdown: kramdown
 highlighter: rouge

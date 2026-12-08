@@ -10,6 +10,9 @@
         <a href="https://orcid.org/{{ site.orcid }}" target="_blank" rel="noopener">ORCID</a>
         <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
+        {% if site.goatcounter_code and site.goatcounter_code != empty %}
+        <button type="button" id="analytics-settings" class="footer-settings">Cookie settings</button>
+        {% endif %}
       </div>
     </div>
   </div>
