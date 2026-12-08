@@ -421,6 +421,12 @@ strong {
   font-size: 0.95rem;
 }
 
+.news-content a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
 .news-tag {
   display: inline-block;
   font-size: 0.7rem;
